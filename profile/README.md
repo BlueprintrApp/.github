@@ -15,9 +15,8 @@ blueprintr add zod
 
 ## Our repositories
 
-- [blueprintr-web](https://github.com/BlueprintrApp/blueprintr-web): the website, where you search, compare and save packages
 - [blueprintr-cli](https://github.com/BlueprintrApp/blueprintr-cli): the command line
-- [blueprintr-core](https://github.com/BlueprintrApp/blueprintr-core): the logic both of them share
+- [blueprintr-core](https://github.com/BlueprintrApp/blueprintr-core): the logic that the command line and our website share
 
 ---
 
